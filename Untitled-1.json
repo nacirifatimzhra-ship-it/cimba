@@ -1,0 +1,85 @@
+{
+    "timestamp": "2025-09-23T10:41:12.545Z",
+    "summary": {
+        "totalMachines": 8,
+        "averageEfficiency": 98.75,
+        "totalProduction": 7900,
+        "activeCount": 6,
+        "maintenanceCount": 1,
+        "offlineCount": 1
+    },
+    "machines": [
+        {
+            "name": "T10",
+            "production": 950,
+            "target": 1000,
+            "efficiency": 95,
+            "status": "En service",
+            "operator": "Jean Dupont",
+            "shift": "Jour"
+        },
+        {
+            "name": "T11",
+            "production": 1100,
+            "target": 1000,
+            "efficiency": 110,
+            "status": "En service",
+            "operator": "Marie Martin",
+            "shift": "Jour"
+        },
+        {
+            "name": "T12",
+            "production": 800,
+            "target": 1000,
+            "efficiency": 80,
+            "status": "Maintenance",
+            "operator": "Pierre Durand",
+            "shift": "Nuit"
+        },
+        {
+            "name": "T13",
+            "production": 1200,
+            "target": 1000,
+            "efficiency": 120,
+            "status": "En service",
+            "operator": "Sophie Leroy",
+            "shift": "Jour"
+        },
+        {
+            "name": "T14",
+            "production": 650,
+            "target": 1000,
+            "efficiency": 65,
+            "status": "Hors service",
+            "operator": "Michel Bernard",
+            "shift": "Nuit"
+        },
+        {
+            "name": "T15",
+            "production": 900,
+            "target": 1000,
+            "efficiency": 90,
+            "status": "En service",
+            "operator": "Anne Moreau",
+            "shift": "Jour"
+        },
+        {
+            "name": "T16",
+            "production": 1000,
+            "target": 1000,
+            "efficiency": 100,
+            "status": "En service",
+            "operator": "Laurent Petit",
+            "shift": "Nuit"
+        },
+        {
+            "name": "T17",
+            "production": 1300,
+            "target": 1000,
+            "efficiency": 130,
+            "status": "En service",
+            "operator": "Isabelle Roux",
+            "shift": "Jour"
+        }
+    ]
+}
